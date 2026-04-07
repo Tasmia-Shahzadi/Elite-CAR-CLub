@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cars - Elite Car Club</title>
+
+<style>
+/* Smooth Scroll & Base Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+   
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    /* Background fix: Overlay + Image */
+    background: url('https://content.api.news/v3/images/bin/247f9a5eb248d170a565c5850090685e');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #0867c6;
+    overflow-x: hidden;
+}
+
+
+/* Navbar with Blur Effect */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(2, 6, 23, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(45deg, #3b82f6, #22c55e);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a {
+    color: #94a3b8;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+/* Header Animation */
+h1 {
+    text-align: center;
+    margin: 50px 0;
+    font-size: 3rem;
+    animation: fadeInDown 1s ease-out;
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cars Grid - Perspective for 3D */
+.cars-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    perspective: 1000px; /* Essential for 3D effects */
+}
+
+/* Professional 3D Card */
+.car-box {
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    
+    
+}
+
+/* Staggered animation for cards */
+@keyframes cardAppear {
+    from { opacity: 0; transform: scale(0.9) translateY(30px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.car-box img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.car-info {
+    padding: 20px;
+    background: linear-gradient(180deg, rgba(30, 41, 59, 0) 0%, #1e293b 100%);
+}
+
+.car-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+}
+
+.price {
+    color: #22c55e;
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.features {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+/* 3D HOVER EFFECTS */
+.car-box:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(59, 130, 246, 0.2);
+    border-color: rgba(59, 130, 246, 0.5);
+}
+
+.car-box:hover img {
+    transform: scale(1.1);
+}
+
+/* Glowing Button Effect (Optional addition) */
+.btn-view {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #3b82f6;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.btn-view:hover {
+    background: #2563eb;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Elite Car Club</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Inventory</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html">Contact</a>
+        <a href="about us.html">about us</a>
+    </nav>
+</header>
+
+<h1>Our Premium Fleet</h1>
+
+<div class="cars-container">
+    <div class="car-box" style="animation-delay: 0.1s;">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Ferrari">
+        <div class="car-info">
+            <h3>Ferrari 488</h3>
+            <span class="price">$280,000</span>
+            <p class="features">V8 Engine • 660 HP • 0-100 in 3.0s</p>
+            <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+        </div>
+    </div>
+
+    <div class="car-box" style="animation-delay: 0.2s;">
+        <img src="https://images.unsplash.com/photo-1493238792000-8113da705763" alt="Lamborghini">
+        <div class="car-info">
+            <h3>Lamborghini Huracan</h3>
+            <span class="price">$300,000</span>
+            <p class="features">V10 Engine • AWD • 325 km/h</p>
+           <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+        </div>
+    </div>
+
+    <div class="car-box" style="animation-delay: 0.3s;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU1B5RDWKqXkWt3t7t2rQbooXfGT7To3Sj-A&s" alt="Bugatti">
+        <div class="car-info">
+            <h3>Bugatti Chiron</h3>
+            <span class="price">$3,000,000</span>
+            <p class="features">W16 Engine • 1500 HP • Hypercar</p>
+           <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+        </div>
+    </div>
+
+    <div class="car-box" style="animation-delay: 0.4s;">
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d" alt="Tesla">
+        <div class="car-info">
+            <h3>Tesla Model S</h3>
+            <span class="price">$90,000</span>
+            <p class="features">Electric • Autopilot • 396 mi range</p>
+           <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+        </div>
+    </div>
+    <div class="car-box" style="animation-delay: 0.3s;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/BMW_G60_520i_1X7A2443.jpg/1280px-BMW_G60_520i_1X7A2443.jpg" alt="BMW 5">
+        <div class="car-info">
+            <h3>BMW 5</h3>
+            <span class="price">$90,000</span>
+            <p class="features">Electric • Autopilot • 396 mi range</p>
+           <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+        </div>
+
+    </div>
+    <div class="car-box" style="animation-delay: 0.3s;">
+        <img src="https://novaluxurycars.ae/wp-content/uploads/2025/11/Bugatti-Pur-Sport-scaled_11zon.webp" alt="Nova">
+        <div class="car-info">
+            <h3>Nova luxry car</h3>
+            <span class="price">$100,000</span>
+            <p class="features">Electric • Autopilot • 396 mi range</p>
+           <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+        </div>
+    </div>
+  <div class="car-box">
+     <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b">
+    <div class="car-info">
+     <h3>Ford Mustang</h3>
+     <p class="price">$55,000</p>
+     <p class="features">Muscle Car • V8 • Classic</p>
+      <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+    </div>
+  </div>
+   <div class="car-box">
+       <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888">
+     <div class="car-info">
+     <h3>Range Rover Sport</h3>
+     <p class="price">$95,000</p>
+     <p class="features">SUV • Luxury • Off-road</p>
+     <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+     </div>
+   </div>
+
+   <div class="car-box">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7">
+      <div class="car-info">
+        <h3>Porsche 911</h3>
+        <p class="price">$120,000</p>
+        <p class="features">Iconic Design • Turbo Engine</p>
+             <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+    </div>
+   </div>
+   <div class="car-box">
+        <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def">
+     <div class="car-info">
+           <h3>Mercedes AMG GT</h3>
+           <p class="price">$140,000</p>
+           <p class="features">V8 Biturbo • Premium Interior</p>
+           <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+      </div>
+    </div>
+    <div class="car-box">
+         <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+        <div class="car-info">
+            <h3>Audi R8</h3>
+           <p class="price">$200,000</p>
+          <p class="features">V10 • Quattro AWD • 602 HP</p>
+          <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+       </div>
+     </div>
+     <div class="car-box">
+             <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d">
+         <div class="car-info">
+                <h3>BMW M4</h3>
+                <p class="price">$75,000</p>
+                <p class="features">Twin Turbo • Sport Mode • Luxury</p>
+                 <a href="booking.html" class="btn-view" style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+          </div>
+     </div>
+</div>
+</body>
+</html>

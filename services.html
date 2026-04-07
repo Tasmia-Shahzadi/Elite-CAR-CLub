@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Elite Car Club</title>
+    <style>
+        body {
+            margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        /* Image Overlay + Background Image */
+        background: linear-gradient(rgba(2, 6, 23, 0.85), rgba(2, 6, 23, 0.85)), 
+                    url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed; 
+        color: rgb(224, 228, 230);
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 50px;
+            background: rgba(2, 6, 23, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(45deg, #3b82f6, #22c55e);
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            color: #94a3b8;
+            margin-left: 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: white; }
+
+        /* Services Grid */
+        .services-section {
+            padding: 80px 50px;
+            text-align: center;
+        }
+
+        .services-section h1 {
+            font-size: 3rem;
+            margin-bottom: 50px;
+            background: linear-gradient(to right, #035f1c, #063577);
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Service Card */
+        .service-card {
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.4s;
+            cursor: default;
+        }
+
+        .service-card:hover {
+            background: #1e293b;
+            transform: translateY(-15px);
+            border-color: #3b82f6;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .service-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #3b82f6;
+        }
+
+        .service-card p {
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        /* Call to Action Footer */
+        .service-footer {
+            margin-top: 60px;
+            background: linear-gradient(90deg, #1e293b, #0f172a);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        .service-footer h2 { margin-bottom: 10px; }
+        .btn-contact {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 30px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Elite Car Club</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Inventory</a>
+        <a href="services.html" style="color: white;">Services</a>
+        <a href="membership.html">VIP</a>
+        <a href="booking.html">Contact</a>
+        <a href="about us.html">about us</a>
+    </nav>
+</header>
+
+<section class="services-section">
+    <h1>Our Premium Services</h1>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">🏎️</div>
+            <h3>Luxury Car Rental</h3>
+            <p>Dunya ki behtareen supercars ko hourly ya daily basis par rent karein aur apni life ka best drive enjoy karein.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🛠️</div>
+            <h3>Professional Maintenance</h3>
+            <p>Humari expert team aapki car ka khayal rakhti hai, advanced diagnostics aur premium parts ke saath.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🛡️</div>
+            <h3>Secure Car Storage</h3>
+            <p>VIP climate-controlled storage jahan aapki qeemti gaariyan mukammal hifazat ke saath rahengi.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚁</div>
+            <h3>Track Day Events</h3>
+            <p>Private race tracks par exclusive events jahan aap apni driving skills ko test kar sakte hain.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>Luxury Detailing</h3>
+            <p>Professional ceramic coating aur interior cleaning jo aapki car ko naya jaisa chamka de.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💼</div>
+            <h3>Chauffeur Service</h3>
+            <p>Hamare trained drivers ke saath VIP travel karein. Events ya business meetings ke liye best option.</p>
+        </div>
+    </div>
+
+    <div class="service-footer">
+        <h2>Custom Requirements?</h2>
+        <p>Agar aapko koi special service chahiye to humein bataiye.</p>
+        <a href="booking.html" class="btn-contact">Contact Us Now</a>
+    </div>
+</section>
+
+</body>
+</html>
